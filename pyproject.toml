@@ -1,0 +1,11 @@
+[project]
+name = "q08-dependabot-config"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas>=3.0.1",
+    "polars>=1.38.1",
+    "pydantic>=2.12.5",
+]
