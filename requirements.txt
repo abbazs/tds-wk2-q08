@@ -1,5 +1,5 @@
 annotated-types==0.7.0
-numpy==2.4.2
+numpy==2.4.4
 pandas==3.0.1
 polars==1.38.1
 polars-runtime-32==1.38.1
